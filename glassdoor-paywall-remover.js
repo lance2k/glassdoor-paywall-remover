@@ -14,8 +14,8 @@
 // @grant          none
 // @homepageURL    https://github.com/lance2k/glassdoor-paywall-remover
 // @supportURL     https://github.com/lance2k/glassdoor-paywall-remover/issues
-// @downloadURL    https://update.greasyfork.org/scripts/544654/Glassdoor%20Paywall%20Remover.user.js
-// @updateURL      https://update.greasyfork.org/scripts/544654/Glassdoor%20Paywall%20Remover.meta.js
+// @downloadURL https://update.greasyfork.org/scripts/572692/Glassdoor%20Paywall%20Remover.user.js
+// @updateURL https://update.greasyfork.org/scripts/572692/Glassdoor%20Paywall%20Remover.meta.js
 //
 // @credits        Originally derived from work by Percio Andrade (https://github.com/percioandrade)
 //                 and Jason Axley (https://greasyfork.org/scripts/531857)
