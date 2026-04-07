@@ -3,7 +3,7 @@
 // @description    Bypasses visual overlays, blur paywalls, and restrictive styles on Glassdoor review pages. Uses partial CSS class matching to survive Glassdoor's CSS module hash rotations.
 // @author         Honey Lance Morales
 // @namespace      https://github.com/lance2k
-// @version        2.0.0
+// @version        2.0.1
 // @license        MIT
 // @match          *://*.glassdoor.com/*
 // @match          *://*.glassdoor.co.uk/*
