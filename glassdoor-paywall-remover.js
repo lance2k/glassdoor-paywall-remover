@@ -66,8 +66,8 @@
         // Permite scroll no main
         addGlobalStyle("main { overflow: auto !important; }");
 
-        // Nuke blur and fixed height on review content via CSS as a safety net
-        addGlobalStyle('[class*="ReviewDetail_blurred"], [class*="review-details_blurred"] { filter: none !important; -webkit-filter: none !important; }');
+        // Nuke blur and fixed height on review/interview content via CSS as a safety net
+        addGlobalStyle('[class*="ReviewDetail_blurred"], [class*="review-details_blurred"], [class*="InterviewDetail_blurred"] { filter: none !important; -webkit-filter: none !important; }');
         addGlobalStyle('[class*="blurredWrapper"] { height: auto !important; overflow: visible !important; }');
         addGlobalStyle('[class*="BlurredOverlay_overlay"], [data-test="blurred-review-overlay"] { display: none !important; }');
 
@@ -104,8 +104,8 @@
             el.remove();
         });
 
-        // Remove blur from review content
-        document.querySelectorAll('[class*="ReviewDetail_blurred"], [class*="review-details_blurred"]').forEach(el => {
+        // Remove blur from review/interview content
+        document.querySelectorAll('[class*="ReviewDetail_blurred"], [class*="review-details_blurred"], [class*="InterviewDetail_blurred"]').forEach(el => {
             removeClassByPartial(el, '_blurred');
             el.style.filter = 'none';
             el.style.webkitFilter = 'none';
